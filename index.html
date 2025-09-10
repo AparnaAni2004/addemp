@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Employee</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-sky-100">
+    <h1 class="text-3xl text-center mt-20 mb-10">Add Employee Details</h1>
+    <form class="max-w-md mx-auto shadow rounded p-9 ">
+        <div class="list md:grid-cols-2 md:gap-6">
+            <div class="relative z-0 w-full mb-5 group">
+                <input type="text " placeholder="Employee Id" id="empid"
+                    class="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent border-0 border-b-2 border-gray-300 appearance-none  dark:border-gray-600 dark:focus:border-blue-500 focus:outline-none focus:ring-0 focus:border-blue-600 peer ">
+
+                <label for="empid"
+                    class="peer-focus:font-medium absolute text-sm text-gray-500  duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] ">
+                </label>
+            </div>
+
+
+
+            <div class="relative z-0 w-full mb-5 group">
+                <input type="text" placeholder="Employee Name" id="empname"
+                    class="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent border-0 border-b-2 border-gray-300 appearance-none  dark:border-gray-600 dark:focus:border-blue-500 focus:outline-none focus:ring-0 focus:border-blue-600 peer">
+
+                <label for="empname"
+                    class="peer-focus:font-medium absolute text-sm text-gray-500  duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] ">
+                </label>
+            </div>
+            <div class="relative z-0 w-full mb-5 group">
+                <input type="text" placeholder="Employee Address" id="empad"
+                    class="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent border-0 border-b-2 border-gray-300 appearance-none  dark:border-gray-600 dark:focus:border-blue-500 focus:outline-none focus:ring-0 focus:border-blue-600 peer">
+
+                <label for="empad"
+                    class="peer-focus:font-medium absolute text-sm text-gray-500  duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] ">
+                </label>
+            </div>
+
+            <div class="relative z-0 w-full mb-5 group">
+                <input type="text" placeholder="Employee Destination" id="empd"
+                    class="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent border-0 border-b-2 border-gray-300 appearance-none  dark:border-gray-600 dark:focus:border-blue-500 focus:outline-none focus:ring-0 focus:border-blue-600 peer">
+
+                <label for="empd"
+                    class="peer-focus:font-medium absolute text-sm text-gray-500  duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] ">
+                </label>
+            </div>
+
+
+            <div class="relative z-0 w-full mb-5 group">
+                <input type="text" placeholder="Employee Experiance" id="empexp"
+                    class="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent border-0 border-b-2 border-gray-300 appearance-none  dark:border-gray-600 dark:focus:border-blue-500 focus:outline-none focus:ring-0 focus:border-blue-600 peer">
+
+
+                <label for="empexp"
+                    class="peer-focus:font-medium absolute text-sm text-gray-500  duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] ">
+                </label>
+            </div>
+
+            <div class="relative z-0 w-full mb-5 group">
+                <input type="text" placeholder="Employee Salary" id="empsal"
+                    class="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent border-0 border-b-2 border-gray-300 appearance-none  dark:border-gray-600 dark:focus:border-blue-500 focus:outline-none focus:ring-0 focus:border-blue-600 peer">
+                <label for="empsal"
+                    class="peer-focus:font-medium absolute text-sm text-gray-500  duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] ">
+                </label>
+            </div>
+
+            <div class="text-center">
+                <button onclick="addEmployee()" type="submit"
+                    class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm w-full sm:w-auto px-5 py-2.5 text-center dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">Add
+                    Employee</button>
+
+            </div>
+        </div>
+    </form>
+
+
+
+    <form class="max-w-md mx-auto shadow rounded p-6">
+        <label for="default-search"
+            class="mb-2 text-sm font-medium text-gray-900 sr-only dark:text-white">Search</label>
+        <div class="relative">
+            <div class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none">
+                <svg class="w-4 h-4 text-gray-500 " aria-hidden="true"
+                    xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="m19 19-4-4m0-7A7 7 0 1 1 1 8a7 7 0 0 1 14 0Z" />
+                </svg>
+            </div>
+            <input type="search" id="empsearch"
+                class="block w-full p-4 ps-10 text-sm text-gray-900 border border-gray-300 rounded-lg bg-gray-50 focus:ring-blue-500 focus:border-blue-500   dark:placeholder-gray-400  dark:focus:ring-blue-500 dark:focus:border-blue-500"
+                placeholder="Search..." required />
+            <button onclick="searchEmployee()" type="button"
+                class="text-white absolute end-2.5 bottom-2.5 bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm px-4 py-2 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">Search</button>
+
+        </div>
+        <div id="result"></div>
+    </form>
+
+
+
+
+
+    <script>
+        function addEmployee() {
+            const employee = {
+                id: empid.value,
+                name: empname.value,
+                address: empad.value,
+                designation: empd.value,
+                experiance: empexp.value,
+                salary: empsal.value
+            }
+            if (employee.id == "" || employee.name == "" || employee.address == "" || employee.designation == "" || employee.experiance == "" || employee.salary == "") {
+                alert("please fill the form")
+            }
+            else {
+                if (employee.id in localStorage) {
+                    alert("employee already existing")
+                }
+                else {
+                    localStorage.setItem(employee.id, JSON.stringify(employee))
+                    alert("employee added successfuly...")
+                }
+            }
+        }
+
+
+
+        function searchEmployee() {
+            let searchKey = empsearch.value
+            console.log(searchKey);
+            if (searchKey in localStorage) {
+                let empDetailse = JSON.parse(localStorage.getItem(searchKey))
+                console.log(empDetailse);
+                result.innerHTML = `
+<a href="#" class="block max-w-sm p-6 bg-white border border-gray-200 rounded-lg shadow-sm hover:bg-gray-100 ">
+
+<h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900 ">Employee Detailse</h5>
+<p class="font-normal text-gray-700 ">ID:${empDetailse.id}</p>
+<p class="font-normal text-gray-700 ">Name:${empDetailse.name}</p>
+<p class="font-normal text-gray-700 ">Address:${empDetailse.address}</p>
+<p class="font-normal text-gray-700 ">Designation:${empDetailse.designation}</p>
+<p class="font-normal text-gray-700 ">Experiance:${empDetailse.experiance}</p>
+<p class="font-normal text-gray-700 ">Salary:${empDetailse.salary}</p>
+</a>
+`
+
+            }
+            else {
+                alert("not found")
+            }
+        }
+
+    </script>
+</body>
+
+</html>
